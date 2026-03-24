@@ -19,19 +19,12 @@ From the project root (`LearnTrack/`):
 # Windows
 javac -d out -sourcepath src src\com\airtribe\learntrack\Main.java
 
-# macOS / Linux
-javac -d out -sourcepath src src/com/airtribe/learntrack/Main.java
-```
-
 ### Run
 
 ```bash
 # Windows
 java -cp out com.airtribe.learntrack.Main
 
-# macOS / Linux
-java -cp out com.airtribe.learntrack.Main
-```
 
 ### VS Code (recommended for beginners)
 
