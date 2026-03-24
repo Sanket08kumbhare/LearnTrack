@@ -3,32 +3,19 @@ package com.airtribe.learntrack.entity;
 import com.airtribe.learntrack.enums.EnrollmentStatus;
 import java.time.LocalDate;
 
-/**
- * Represents a student's enrollment in a specific course.
- *
- * Demonstrates:
- *   - Encapsulation
- *   - Enum usage (EnrollmentStatus)
- *   - java.time.LocalDate for dates (no legacy Date class)
- */
 public class Enrollment {
 
-    // ── Fields ────────────────────────────────────────────
     private int              id;
     private int              studentId;
     private int              courseId;
     private LocalDate        enrollmentDate;
     private EnrollmentStatus status;
 
-    // ── Constructors ──────────────────────────────────────
-
-    /** Default constructor. */
     public Enrollment() {
         this.status         = EnrollmentStatus.ACTIVE;
         this.enrollmentDate = LocalDate.now();
     }
 
-    /** Full parameterized constructor. */
     public Enrollment(int id, int studentId, int courseId) {
         this.id             = id;
         this.studentId      = studentId;
@@ -37,13 +24,9 @@ public class Enrollment {
         this.status         = EnrollmentStatus.ACTIVE;
     }
 
-    // ── Business helpers ──────────────────────────────────
-
     public boolean isActive()    { return status == EnrollmentStatus.ACTIVE; }
     public void markCompleted()  { this.status = EnrollmentStatus.COMPLETED; }
     public void markCancelled()  { this.status = EnrollmentStatus.CANCELLED; }
-
-    // ── Display helper ────────────────────────────────────
 
     public String toFormattedString() {
         return String.format(
@@ -56,7 +39,6 @@ public class Enrollment {
         );
     }
 
-    // ── Getters & Setters ─────────────────────────────────
 
     public int getId()                                  { return id; }
     public void setId(int id)                           { this.id = id; }

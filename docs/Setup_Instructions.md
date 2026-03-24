@@ -27,23 +27,6 @@ Expected output:
 java version "17.x.x" ...
 javac 17.x.x
 ```
-
-### macOS
-
-Using Homebrew (recommended):
-```bash
-brew install --cask temurin@17
-java -version
-```
-
-### Linux (Ubuntu / Debian)
-
-```bash
-sudo apt update
-sudo apt install temurin-17-jdk
-java -version
-```
-
 ---
 
 ## Hello World — Verification
